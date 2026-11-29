@@ -28,3 +28,5 @@ Links:
 Web: https://costanza.jaybulb.com
 App Store: https://apps.apple.com/app/id6829546496
 GitHub: https://github.com/nulljosh/costanza
+
+Post: https://www.producthunt.com/posts/new/7GOXRTWJ7CQXLPIJH7C5AZP2F366ROOCQ6 (scheduled Nov 30 2026, 12:01 a.m. PT)
