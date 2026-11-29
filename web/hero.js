@@ -1,9 +1,9 @@
-// Hero wall: the Co-Stanza feed. Real poems from the network first, then a few house poems to fill the wall;
-// each card writes its poem in line by line, holds, and moves on. Strangers' text, so textContent only.
+// Hero: the Co-Stanza feed, one full-bleed poem. Real poems from the network first, then a few house poems;
+// the poem writes itself in line by line, holds, and moves on. Strangers' text, so textContent only.
 (function () {
   var wall = document.getElementById('pwall'); if (!wall) return;
   var still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var n = innerWidth <= 560 ? 3 : innerWidth <= 900 ? 6 : 9;
+  var n = 1;
   var HOUSE = [ // ponytail: shown only to pad the wall while the network is small; labelled "house poem", never a fake user
     ['Tuesday', 'The kettle clicks off.\nI forgot why I stood up.\nThe tea is good though.'],
     ['Inbox', 'Forty unread.\nI read one, about a sale.\nI feel accomplished.'],
@@ -32,14 +32,14 @@
       .then(function () { return wait(3200 + j * 180); });
   }
   var start = function () { cards.forEach(function (c, j) { if (still) { play(c, j); return; } wait(j * 260).then(function loop() { return play(c, j).then(loop); }); }); };
-  // Real poems from the network, newest first; they lead the wall.
+  // Real poems from the network, newest first; they lead.
   fetch('https://api.jaybulb.com/rest/stanza_poems?select=title,body,pen_name&order=created_at.desc&limit=20')
     .then(function (r) { return r.ok ? r.json() : []; })
     .then(function (rows) { var real = (rows || []).filter(function (r) { return r.body; }).map(function (r) { return { title: r.title, body: r.body, pen: r.pen_name || 'Anonymous' }; }); poems = real.concat(HOUSE); })
     .catch(function () {}).then(start);
 })();
 
-// Hero parallax: the wall drifts at 0.45, the copy lifts at 0.2 and fades. Off under reduced motion.
+// Hero parallax: the poem drifts at 0.45, the copy lifts at 0.2 and fades. Off under reduced motion.
 (function () {
   var bg = document.querySelector('.hero-bg'), copy = document.querySelector('.hero-copy');
   if (!bg || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
