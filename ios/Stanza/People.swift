@@ -21,7 +21,7 @@ struct KudosRow: View {
                     busy = true
                     Task { if await store.setKudos(poem, given: !given) { given.toggle() }; busy = false }
                 } label: { Label(given ? "You read this" : "I read this", systemImage: given ? "checkmark" : "book") }
-                .buttonStyle(.bordered).buttonBorderShape(.capsule).tint(given ? .secondary : .accentPink)
+                .buttonStyle(.bordered).buttonBorderShape(.capsule).tint(given ? .secondary : .brandBlue)
                 .disabled(busy)
             }
         }
@@ -48,7 +48,7 @@ struct AuthorView: View {
                     if store.token != nil, !poems.contains(where: { $0.user_id == store.userId }) {
                         let on = store.follows.contains(name)
                         Button(on ? "Following" : "Follow") { Task { await store.toggleFollow(name) } }
-                            .buttonStyle(.bordered).buttonBorderShape(.capsule).tint(on ? .secondary : .accentPink)
+                            .buttonStyle(.bordered).buttonBorderShape(.capsule).tint(on ? .secondary : .brandBlue)
                     }
                 }
                 .padding(.vertical, 8)

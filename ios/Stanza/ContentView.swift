@@ -70,14 +70,14 @@ struct ContentView: View {
             }
             .sheet(isPresented: $account) { AccountView(store: store) }
         }
-        .tint(.accentPink)
+        .tint(.brandBlue)
     }
 }
 
 enum Route: Hashable { case poem(String), author(String) }
 private struct EditTarget: Identifiable { let poem: Poem?; var id: String { poem?.id ?? "new" } }
 
-extension Color { static let accentPink = Color(red: 0.82, green: 0.16, blue: 0.36) } // brand #d12a5c
+extension Color { static let brandBlue = Color(red: 0.16, green: 0.44, blue: 0.82) } // brand #2a70d1
 
 extension View {
     /// One centred column on iPad and Mac, like the poem page; a phone fills the width anyway.
