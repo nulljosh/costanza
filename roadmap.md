@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] 1.1.0 with Co-Stanza Pro is built. Submit it in its turn, one submission a week, and deploy the site's privacy page the same day. Settle the name and the pink first (asked Nov 13, 16 and 23)
+
 
 ## Mobbin pass (2026-11-01)
 
@@ -16,7 +18,7 @@ Compared against Poetry Foundation, Poetizer, Medium, Glass, Quill and Day One. 
 | Pixel avatar on native, same as web | Glass, Poetizer | S | 1.0 |
 | Follow a pen name and a Following feed (web has it) | Poetizer, Medium, Glass | M | built, ships in 1.1 once 1.0 clears review |
 | Quiet "I read this" on native (web has it) | Medium | M | built, ships in 1.1 once 1.0 clears review |
-| Read a poem aloud with the system voice | Poetry Foundation | M | open |
+| Read a poem aloud with the system voice | Poetry Foundation | M | built, part of Pro in 1.1.0 |
 | A poem of the day at the top, and a widget | Poem of the Day, Quill | M | open |
 
 ## Ingested 2026-11-13

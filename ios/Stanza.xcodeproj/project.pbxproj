@@ -9,21 +9,40 @@
 /* Begin PBXBuildFile section */
 		04596AEB5C1350FE7275CF09 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47C2D2CD5E92C71BD5FE5152 /* ContentView.swift */; };
 		1D817D11DB39A11DD84B6F08 /* StanzaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C93861DFFB86ABEE7ECEAB87 /* StanzaApp.swift */; };
+		21FEB8AECF23B176C917ED3E /* AppPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB55B168047D1F090F3AB01F /* AppPro.swift */; };
 		2821240CF03EDE70DB6C8D6A /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20471AD136F7225D6B357E8 /* Store.swift */; };
+		7D4F957F753E06C17C8FE41F /* PaywallTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A9C1A3EB1DCADB49525D39 /* PaywallTests.swift */; };
+		8F36289E8B647ED9916624E6 /* CostanzaPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = C739BF7656851A48765991D7 /* CostanzaPro.swift */; };
 		B4B3C7B9932AA98185A407D2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ED541501F8D494E902204A8A /* Assets.xcassets */; };
 		B97398B505F3CA9E03BD70BA /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 045CBD4E0A1E7549DCD6527B /* KeychainHelper.swift */; };
 		FA6C89C5C8C6FDA206E24D59 /* People.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3AD1C2A62DC3CEEE926944A /* People.swift */; };
+		FBDFAF70932DCE70C05BD5B3 /* Costanza.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 979B1C415E874C221D74C6A2 /* Costanza.storekit */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		824F88FAF1E38C53E67B7B39 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C7727E852674A0F9D8C08FC4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FE86791321F3C1825CCBAA57;
+			remoteInfo = Stanza;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		045CBD4E0A1E7549DCD6527B /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		430F859EE775DE4D009C953E /* StanzaUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StanzaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		47C2D2CD5E92C71BD5FE5152 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		979B1C415E874C221D74C6A2 /* Costanza.storekit */ = {isa = PBXFileReference; path = Costanza.storekit; sourceTree = "<group>"; };
 		A3AD1C2A62DC3CEEE926944A /* People.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = People.swift; sourceTree = "<group>"; };
+		C3A9C1A3EB1DCADB49525D39 /* PaywallTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallTests.swift; sourceTree = "<group>"; };
+		C739BF7656851A48765991D7 /* CostanzaPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CostanzaPro.swift; sourceTree = "<group>"; };
 		C93861DFFB86ABEE7ECEAB87 /* StanzaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StanzaApp.swift; sourceTree = "<group>"; };
 		CAAD8852AE4BB829AFBFCC60 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		E5093E19193FDCFF298E1B58 /* Stanza.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Stanza.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		ED541501F8D494E902204A8A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F20471AD136F7225D6B357E8 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		FB55B168047D1F090F3AB01F /* AppPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPro.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -31,6 +50,7 @@
 			isa = PBXGroup;
 			children = (
 				E5093E19193FDCFF298E1B58 /* Stanza.app */,
+				430F859EE775DE4D009C953E /* StanzaUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -40,14 +60,26 @@
 			children = (
 				ED541501F8D494E902204A8A /* Assets.xcassets */,
 				E6A4CDC8EDD6202ACC059E38 /* Stanza */,
+				E2443B2656ABAB1461AC5D17 /* UITests */,
 				0BDF4263D25E1EC5FC633B16 /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		E2443B2656ABAB1461AC5D17 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				979B1C415E874C221D74C6A2 /* Costanza.storekit */,
+				C3A9C1A3EB1DCADB49525D39 /* PaywallTests.swift */,
+			);
+			path = UITests;
 			sourceTree = "<group>";
 		};
 		E6A4CDC8EDD6202ACC059E38 /* Stanza */ = {
 			isa = PBXGroup;
 			children = (
+				FB55B168047D1F090F3AB01F /* AppPro.swift */,
 				47C2D2CD5E92C71BD5FE5152 /* ContentView.swift */,
+				C739BF7656851A48765991D7 /* CostanzaPro.swift */,
 				CAAD8852AE4BB829AFBFCC60 /* Info.plist */,
 				045CBD4E0A1E7549DCD6527B /* KeychainHelper.swift */,
 				A3AD1C2A62DC3CEEE926944A /* People.swift */,
@@ -60,6 +92,25 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		B9A87B5FC9AFB2A606D07D50 /* StanzaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BCDCF3419B105FAD5F184D7 /* Build configuration list for PBXNativeTarget "StanzaUITests" */;
+			buildPhases = (
+				1F9A728FA4D5EAEC46E5CDBD /* Sources */,
+				F62913142CA463679EAFDAFC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DBBC6132E0B2B652F9377057 /* PBXTargetDependency */,
+			);
+			name = StanzaUITests;
+			packageProductDependencies = (
+			);
+			productName = StanzaUITests;
+			productReference = 430F859EE775DE4D009C953E /* StanzaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		FE86791321F3C1825CCBAA57 /* Stanza */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 60BFF55F923879FD7779A3EF /* Build configuration list for PBXNativeTarget "Stanza" */;
@@ -87,6 +138,9 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					B9A87B5FC9AFB2A606D07D50 = {
+						TestTargetID = FE86791321F3C1825CCBAA57;
+					};
 					FE86791321F3C1825CCBAA57 = {
 						DevelopmentTeam = QMM486NPYC;
 						ProvisioningStyle = Automatic;
@@ -108,6 +162,7 @@
 			projectRoot = "";
 			targets = (
 				FE86791321F3C1825CCBAA57 /* Stanza */,
+				B9A87B5FC9AFB2A606D07D50 /* StanzaUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -121,14 +176,32 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		F62913142CA463679EAFDAFC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FBDFAF70932DCE70C05BD5B3 /* Costanza.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		1F9A728FA4D5EAEC46E5CDBD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D4F957F753E06C17C8FE41F /* PaywallTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		88F3E474FFE531EA4D164C92 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				21FEB8AECF23B176C917ED3E /* AppPro.swift in Sources */,
 				04596AEB5C1350FE7275CF09 /* ContentView.swift in Sources */,
+				8F36289E8B647ED9916624E6 /* CostanzaPro.swift in Sources */,
 				B97398B505F3CA9E03BD70BA /* KeychainHelper.swift in Sources */,
 				FA6C89C5C8C6FDA206E24D59 /* People.swift in Sources */,
 				1D817D11DB39A11DD84B6F08 /* StanzaApp.swift in Sources */,
@@ -137,6 +210,14 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DBBC6132E0B2B652F9377057 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FE86791321F3C1825CCBAA57 /* Stanza */;
+			targetProxy = 824F88FAF1E38C53E67B7B39 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		3538DF41F4F3D14075F101DF /* Debug */ = {
@@ -193,7 +274,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 202609091200;
+				CURRENT_PROJECT_VERSION = 202612182000;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -206,7 +287,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -251,7 +332,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 202609091200;
+				CURRENT_PROJECT_VERSION = 202612182000;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
@@ -270,7 +351,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -281,6 +362,40 @@
 				SWIFT_VERSION = 5.9;
 			};
 			name = Debug;
+		};
+		B3FAAA2967FEF6E3719E64CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heyitsmejosh.stanza.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Stanza;
+			};
+			name = Debug;
+		};
+		F059C5166A00F5C0EDD8C13E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.heyitsmejosh.stanza.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Stanza;
+			};
+			name = Release;
 		};
 		F4418A1E40CFC613F2E8A93E /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -310,6 +425,15 @@
 			buildConfigurations = (
 				6878BCF28E1D088B217471E2 /* Debug */,
 				483C592464638DC3EC3A4195 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5BCDCF3419B105FAD5F184D7 /* Build configuration list for PBXNativeTarget "StanzaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B3FAAA2967FEF6E3719E64CA /* Debug */,
+				F059C5166A00F5C0EDD8C13E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

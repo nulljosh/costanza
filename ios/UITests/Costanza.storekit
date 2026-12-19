@@ -1,0 +1,76 @@
+{
+  "identifier": "COST0000",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "22724521",
+      "localizations": [],
+      "name": "Co-Stanza Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "14.99",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6849329158",
+          "introductoryOffer": {
+            "internalID": "68493291581",
+            "paymentMode": "free",
+            "subscriptionPeriod": "P3D"
+          },
+          "localizations": [
+            {
+              "description": "Read aloud, pictures and drafts",
+              "displayName": "Co-Stanza Pro Yearly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.heyitsmejosh.stanza.pro.yearly",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Co-Stanza Pro Yearly",
+          "subscriptionGroupID": "22724521",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "1.99",
+          "familyShareable": false,
+          "groupNumber": 2,
+          "internalID": "6849304937",
+          "introductoryOffer": {
+            "internalID": "68493049371",
+            "paymentMode": "free",
+            "subscriptionPeriod": "P3D"
+          },
+          "localizations": [
+            {
+              "description": "Read aloud, pictures and drafts",
+              "displayName": "Co-Stanza Pro Monthly",
+              "locale": "en_US"
+            }
+          ],
+          "productID": "com.heyitsmejosh.stanza.pro.monthly",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Co-Stanza Pro Monthly",
+          "subscriptionGroupID": "22724521",
+          "type": "RecurringSubscription",
+          "winbackOffers": []
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}
