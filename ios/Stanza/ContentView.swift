@@ -271,6 +271,9 @@ struct AccountView: View {
                         request.requestedScopes = [.email]
                         request.nonce = sha256(appleNonce)
                     } onCompletion: { result in
+                        if case .failure(let e) = result, (e as? ASAuthorizationError)?.code != .canceled {
+                            store.error = "Sign in with Apple isn't available on this device right now. Use email instead."
+                        }
                         guard case .success(let auth) = result,
                               let cred = auth.credential as? ASAuthorizationAppleIDCredential,
                               let tokenData = cred.identityToken,
