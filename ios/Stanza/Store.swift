@@ -80,6 +80,10 @@ final class Store {
     }
 
     func load() async {
+        #if DEBUG
+        // `-poems <data>`: the purchase test brings its own poem, so it needs no live feed.
+        if let d = UserDefaults.standard.data(forKey: "poems"), let p = try? JSONDecoder().decode([Poem].self, from: d) { poems = p; return }
+        #endif
         do { poems = try JSONDecoder().decode([Poem].self, from: await call("GET", "/rest/stanza_poems?select=*&order=created_at.desc&limit=50")) }
         catch { self.error = error.localizedDescription }
     }

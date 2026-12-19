@@ -8,8 +8,8 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.9"
-    MARKETING_VERSION: "1.0"
-    CURRENT_PROJECT_VERSION: "202609091200"
+    MARKETING_VERSION: "1.1.0"
+    CURRENT_PROJECT_VERSION: "202612182000"
 targets:
   Stanza:
     type: application
@@ -28,7 +28,26 @@ targets:
         DEVELOPMENT_TEAM: QMM486NPYC
         CODE_SIGN_STYLE: Automatic
         CODE_SIGN_ENTITLEMENTS: Stanza.entitlements
+  # Buys Co-Stanza Pro from a local test store. Run by .github/workflows/test.yml.
+  StanzaUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+        excludes: ["*.storekit"]
+      - path: UITests/Costanza.storekit
+        buildPhase: resources
+    dependencies: [{target: Stanza}]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.heyitsmejosh.stanza.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Stanza
 schemes:
+  StanzaPro:
+    build: {targets: {Stanza: all, StanzaUITests: [test]}}
+    test: {targets: [StanzaUITests]}
+    shared: true
   Stanza:
     build:
       targets:

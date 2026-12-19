@@ -4,7 +4,7 @@ import SwiftUI
 struct ContentView: View {
     @State private var store = Store()
     @State private var writing: Poem?? = nil
-    @State private var account = false
+    @State private var account = UserDefaults.standard.bool(forKey: "openAccount")  // `-openAccount YES`, for tests
     @State private var path: [Route] = []
     @State private var query = ""
     @State private var scope: Shelf = .all
@@ -145,7 +145,7 @@ struct PoemView: View {
 
     /// Reports go to a person who reads them and removes poems that break the rules within a day.
     private var reportURL: URL? {
-        var c = URLComponents(string: "mailto:trommatic@icloud.com")
+        var c = URLComponents(string: "mailto:info@jaybulb.com")
         c?.queryItems = [.init(name: "subject", value: "Co-Stanza report: \(poem.id)"),
                          .init(name: "body", value: "What is wrong with \"\(poem.title)\" by \(poem.pen_name)?\n\n\(link.absoluteString)")]
         return c?.url
@@ -158,7 +158,8 @@ struct PoemView: View {
                 NavigationLink(value: Route.author(poem.pen_name)) { Byline(poem: poem, size: 24) }
                     .buttonStyle(.plain)
                 Text(poem.body).font(.title3).lineSpacing(8).padding(.top, 20).textSelection(.enabled)
-                KudosRow(poem: poem, store: store).padding(.top, 28)
+                PoemTools(poem: poem).padding(.top, 28)
+                KudosRow(poem: poem, store: store).padding(.top, 12)
             }
             .frame(maxWidth: 560, alignment: .leading).padding(24)
             .frame(maxWidth: .infinity)
@@ -198,6 +199,7 @@ struct WriteView: View {
     @AppStorage("pen") private var pen = ""
     @State private var title = ""
     @State private var text = ""
+    @State private var draft: UUID?
     @State private var busy = false
 
     var body: some View {
@@ -208,6 +210,7 @@ struct WriteView: View {
                 Section {
                     TextEditor(text: $text).frame(minHeight: 260)
                 } footer: { Text("A blank line starts a new stanza.") }
+                if editing == nil { DraftsSection(current: $draft, pen: $pen, title: $title, text: $text) }
                 if !store.error.isEmpty { Text(store.error).foregroundStyle(.red) }
             }
             .navigationTitle(editing == nil ? "Write" : "Edit")
@@ -218,7 +221,10 @@ struct WriteView: View {
                         Task {
                             busy = true
                             let ok = if let editing { await store.update(editing, pen: pen, title: title, body: text) } else { await store.publish(pen: pen, title: title, body: text) }
-                            if ok { dismiss() }
+                            if ok {
+                                if let draft { Draft.save(Draft.load().filter { $0.id != draft }) }  // it is a poem now
+                                dismiss()
+                            }
                             busy = false
                         }
                     }
@@ -278,6 +284,9 @@ struct AccountView: View {
                     .frame(height: 44)
 
                     if !store.error.isEmpty { Text(store.error).foregroundStyle(.secondary) }
+                }
+                if ProStore.canSell {
+                    Section { ProRow() } header: { Text("Co-Stanza Pro") } footer: { ProFooter() }
                 }
             }
             .navigationTitle(store.token == nil ? "Sign in" : "Account")

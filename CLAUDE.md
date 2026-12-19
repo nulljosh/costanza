@@ -9,3 +9,7 @@ Poetry network. Svbtle-shaped: one column, name, poems, nothing else. Live at co
 - Auth: web offers Apple/Google/GitHub/X plus email/password, native offers Apple plus email/password, deterministic pixel avatars (seeded from pen name, no schema/storage), account deletion via jaybulb-api `DELETE /auth/user`, which removes every poem too
 - Design tokens from heyitsmejosh.com/tokens.css. Sans-serif only, no emojis, no purple
 - Auth emails: authmail THEMES has a `stanza` row; redirect host is in the spark allow-list
+
+## Co-Stanza Pro (Apple apps, from 1.1.0)
+
+`ios/Stanza/AppPro.swift` is the same file in every app; `CostanzaPro.swift` has this app's words, read aloud, the picture card and drafts. `macos/project.yml` lists shared files one by one, so add new ones there too. Keep `ios/UITests/Costanza.storekit` the same as App Store Connect. Money: `docs/MONEY.md`.

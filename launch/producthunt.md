@@ -19,10 +19,10 @@ Blank lines split stanzas, and single line breaks stay where you typed them. Tha
 
 It runs on the web and on iPhone, iPad and Mac. Sign in with Apple, Google, GitHub, X or email. Your avatar is a pixel picture made from your pen name, so there is nothing to upload. Delete your account whenever you like, and every poem goes with it.
 
-The name is Co-Stanza because the plain one was taken on the App Store. Everything is free. Nobody is counting, including me.
+The name is Co-Stanza because the plain one was taken on the App Store. Reading, writing and publishing are free. Nobody is counting, including me.
 
 Pricing line:
-Free.
+Free, with an optional Co-Stanza Pro in the Apple apps.
 
 Links:
 Web: https://costanza.jaybulb.com
