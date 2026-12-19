@@ -63,6 +63,23 @@ final class PaywallTests: XCTestCase {
         waitFor("Share a poem as a picture")
     }
 
+    /// Poems, Saved, Write and Settings along the bottom; signing in is under Settings.
+    func testTabs() {
+        launch(poem)
+        let feed = waitFor("Small Test")
+        for name in ["Poems", "Saved", "Write", "Settings"] { XCTAssert(feed.contains(name), "\(name) tab missing from: \(feed)") }
+        picture("poems")
+        app.tabBars.buttons["Saved"].firstMatch.tap()
+        waitFor("Nothing saved")
+        app.tabBars.buttons["Write"].firstMatch.tap()
+        waitFor("Sign in to write")
+        picture("write")
+        app.tabBars.buttons["Settings"].firstMatch.tap()
+        let settings = waitFor("Forgot password?")
+        XCTAssert(settings.contains("Create account") && settings.contains("Get \(proName)"))
+        picture("settings")
+    }
+
     private func launch(_ arguments: [String]) {
         app.terminate()
         app.launchArguments = arguments
