@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] 1.1.0 with Co-Stanza Pro is built. Submit it in its turn, one submission a week, and deploy the site's privacy page the same day. Settle the name and the pink first (asked Nov 13, 16 and 23)
+- [ ] 1.1.0 with Co-Stanza Pro is built. Submit it in its turn, one submission a week, and deploy the site's privacy page the same day. Settle the name first (asked Nov 13, 16 and 23). The pink is gone since 2026-12-18: the store screenshots still show it, so retake them
 
 
 ## Mobbin pass (2026-11-01)
@@ -36,4 +36,4 @@ Compared against Poetry Foundation, Poetizer, Medium, Glass, Quill and Day One. 
 
 - [ ] **Stanza**: What’s the name?
   - Removed “co”?
-  - Remove the pink lmfao
+  - [x] Remove the pink lmfao (blue since 2026-12-18)
