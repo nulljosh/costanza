@@ -22,7 +22,6 @@ Compared against Poetry Foundation, Poetizer, Medium, Glass, Quill and Day One. 
 | A poem of the day at the top, and a widget | Poem of the Day, Quill | M | open |
 
 ## Ingested 2026-11-13
-- [ ] Redesign the brand kit and design system. What's the difference between the two? Make it blue not pink. "All my projects are blue though maybe we should differentiate a bit." Question for Joshua: blue, or a different colour so it stands apart?
 
 ## Ingested 2026-11-14
 - [ ] (Note "Harp icon") Co-Stanza and Epiphany both have duplicate harp icons. Make them more unique (`/icon`).
