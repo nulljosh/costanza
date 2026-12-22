@@ -1,22 +1,22 @@
-/* Tripwire design tokens. One source for the landing (brand/tokens.css is the same file).
-   Shared house system: 8 point grid, one radius set, 48 point capsule controls, the system font. Red is the only colour Tripwire owns. */
+/* Co-Stanza design tokens for the landing. Colours match brand/BRAND.md.
+   Shared house system: 8 point grid, one radius set, 48 point capsule controls, the system font. Blue is the only colour Co-Stanza owns. */
 :root {
   /* colour */
-  --accent: #171717;          /* actions and links, AA on white */
-  --btn: #171717;             /* solid buttons, white label */
-  --frame: #171717;           /* the thin frame down the window edges */
-  --band: #171717;            /* full-bleed red sections */
-  --band-sub: #d6d6d6;        /* secondary text on the band, AA */
-  --band-art: #8a8a8a;        /* the diff wall on the band */
+  --accent: #2a70d1;          /* actions and links, AA on white */
+  --btn: #2a70d1;             /* solid buttons, white label */
+  --frame: #2a70d1;           /* the thin frame down the window edges */
+  --band: #2a70d1;            /* full-bleed blue sections */
+  --band-sub: #fff;           /* secondary text on the band, AA */
+  --band-art: #6fabff;        /* art on the band */
   --band-line: rgba(255, 255, 255, .22);
-  --accent-light: #e07a4f;    /* icon gradient top */
-  --accent-deep: #b5502c;     /* icon gradient bottom */
+  --accent-light: #6fabff;    /* icon gradient top */
+  --accent-deep: #2a70d1;     /* icon gradient bottom */
   --ring: color-mix(in srgb, var(--accent) 30%, transparent);
-  --bg: #fdfdfd;
-  --surface: #f4f4f4;
-  --line: #e2e2e2;
-  --text: #1a1a1a;
-  --sub: #5d5a5c;
+  --bg: #ffffff;
+  --surface: #f5f5f7;
+  --line: #e5e5ea;
+  --text: #1d1d1f;
+  --sub: #5c5f6a;
   --live: #1a7f37;            /* open issue, added field */
   --bad: #c0392b;             /* removed field */
 
@@ -36,17 +36,12 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --accent: #f2f2f2;
-    --btn: #3a3a3a;
-    --frame: #3a3a3a;
-    --band: #1c1c1c;
-    --band-sub: #cfcfcf;
-    --band-art: #8a8a8a;
-    --bg: #0b0b0b;
-    --surface: #161616;
-    --line: #2c2c2c;
-    --text: #f5f2f3;
-    --sub: #b1a6a9;
+    --accent: #6fabff;        /* links, AA on black */
+    --bg: #000000;
+    --surface: #1c1c1e;
+    --line: #2c2c2e;
+    --text: #f5f5f7;
+    --sub: #a1a1a6;
     --live: #4caf6e;
     --bad: #ff6b6b;
   }
