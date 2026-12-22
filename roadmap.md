@@ -24,7 +24,7 @@ Compared against Poetry Foundation, Poetizer, Medium, Glass, Quill and Day One. 
 ## Ingested 2026-11-13
 
 ## Ingested 2026-11-14
-- [ ] (Note "Harp icon") Co-Stanza and Epiphany both have duplicate harp icons. Make them more unique (`/icon`).
+- [ ] (Note "Harp icon") Co-Stanza and Epiphany both have duplicate harp icons. Make them more unique (`/icon`). The SVGs here are poem lines now; still to do: export the PNGs (iOS, Mac, watch, web, brand) from `brand/icon-tile.svg` and the glyph in `Costanza.icon` from `brand/mark.svg` in white.
 
 ## Ingested 2026-11-16
 - [ ] (Note "Costanza") Needs a better name, without the dash. Remove the pink; make it blue or something.

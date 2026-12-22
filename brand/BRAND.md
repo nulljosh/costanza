@@ -1,6 +1,6 @@
 # Costanza brand kit and design system
 
-A lyre: poems are lyrics
+Poem lines: two short stanzas, uneven, the way a poem sits on a page
 
 ## The mark
 One bold flat white glyph on an accent gradient tile. No text, no outline, no emblem.
