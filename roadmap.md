@@ -34,3 +34,7 @@ Compared against Poetry Foundation, Poetizer, Medium, Glass, Quill and Day One. 
 - [ ] **Stanza**: What’s the name?
   - Removed “co”?
   - [x] Remove the pink lmfao (blue since 2026-12-18)
+
+## Ingested 2026-12-22
+- [ ] (Note "Stanza") Fix name.
+- [ ] (Note "Stanza") Refresh brand kit and design system: colors, splash screen etc. (`/brand`)
