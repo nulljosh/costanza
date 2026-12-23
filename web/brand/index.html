@@ -10,8 +10,9 @@
 <style>
 @import url("https://jaybulb.com/tokens.css");
 @import url("tokens.css");
-/* written by make_brand_page.py; white paper in light mode, the shared tokens in dark */
+/* written by make_brand_page.py; paper and ink as in BRAND.md */
 @media (prefers-color-scheme: light) { :root { --color-bg: #fff; --color-bg2: #f5f5f7; --color-hairline: #e5e5ea; } }
+@media (prefers-color-scheme: dark) { :root { --color-bg: #000; --color-bg2: #1c1c1e; --color-hairline: #2c2c2e; --color-text: #f5f5f7; --color-secondary: #a1a1a6; } }
 :root { --a: #2a70d1; --a-light: #6fabff; --a-deep: #2a70d1; --a-solid: #2a70d1; --a-link: #2a70d1; --ink: var(--color-text, #1d1d1f); --paper: var(--color-bg, #fff); --surface: var(--color-bg2, #f5f5f7); --line: var(--color-hairline, #e5e5ea); --sub: var(--color-secondary, rgba(0,0,0,.64)); }
 @media (prefers-color-scheme: dark) { :root { --a-link: #6fabff; } }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -77,8 +78,8 @@ footer { padding: 48px 0; text-align: center; font-size: 13px; color: var(--sub)
 
   <section aria-labelledby="mark-h">
     <p class="label">The mark</p>
-    <h2 id="mark-h">Poem lines</h2>
-    <p class="intro">Lines of a poem, short and uneven, the way a poem sits on a page. One bold white glyph on a gradient tile, no text, no outline.</p>
+    <h2 id="mark-h">A lyre</h2>
+    <p class="intro">Poems are lyrics. One bold white glyph on a gradient tile, no text, no outline.</p>
     <div class="marks">
       <figure><img src="icon-1024.png" width="160" height="160" alt="The Costanza icon at 160 pixels"><figcaption>160</figcaption></figure>
       <figure><img src="icon-1024.png" width="64" height="64" alt="The Costanza icon at 64 pixels"><figcaption>64</figcaption></figure>
@@ -100,10 +101,10 @@ footer { padding: 48px 0; text-align: center; font-size: 13px; color: var(--sub)
       <div class="card"><div class="sw" style="background:#6fabff"></div><b>Accent light</b><small><code>#6fabff</code>. The top of the icon.</small></div>
       <div class="card"><div class="sw" style="background:#2a70d1"></div><b>Accent deep</b><small><code>#2a70d1</code>. The foot of the icon.</small></div>
       <div class="card"><div class="sw" style="background:linear-gradient(#6fabff,#2a70d1)"></div><b>Icon gradient</b><small><code>#6fabff</code> to <code>#2a70d1</code>, top to bottom.</small></div>
-      <div class="card"><div class="sw" style="background:#fff"></div><b>Paper</b><small><code>#ffffff</code> light, <code>#1c1a17</code> dark.</small></div>
-      <div class="card"><div class="sw" style="background:#f5f5f7"></div><b>Surface</b><small><code>#f5f5f7</code> light, <code>#26231f</code> dark.</small></div>
-      <div class="card"><div class="sw" style="background:#e5e5ea"></div><b>Hairline</b><small><code>#e5e5ea</code> light, <code>#3a352e</code> dark.</small></div>
-      <div class="card"><div class="sw" style="background:#1d1d1f"></div><b>Ink</b><small><code>#1d1d1f</code> light, <code>#f5f0e4</code> dark.</small></div>
+      <div class="card"><div class="sw" style="background:#fff"></div><b>Paper</b><small><code>#ffffff</code> light, <code>#000000</code> dark.</small></div>
+      <div class="card"><div class="sw" style="background:#f5f5f7"></div><b>Surface</b><small><code>#f5f5f7</code> light, <code>#1c1c1e</code> dark.</small></div>
+      <div class="card"><div class="sw" style="background:#e5e5ea"></div><b>Hairline</b><small><code>#e5e5ea</code> light, <code>#2c2c2e</code> dark.</small></div>
+      <div class="card"><div class="sw" style="background:#1d1d1f"></div><b>Ink</b><small><code>#1d1d1f</code> light, <code>#f5f5f7</code> dark.</small></div>
     </div>
   </section>
 

@@ -10,10 +10,32 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # A pull request that only touches the website or the docs does not wait for a Mac: they are scarce, and no app is
+  # built from these files. Anything not listed, or a list that can't be read, gets the full Mac run.
+  changes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions: {contents: read, pull-requests: read}
+    outputs:
+      app: ${{ steps.files.outputs.app }}
+    steps:
+      - id: files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          WEB: '^[^/]+\.(md|svg)$|^(docs|web|kmp|tui|brand|launch|metadata|screenshots)/|^(test\.mjs|wrangler\.toml|\.gitignore)$'
+        run: |
+          app=true
+          if [ -n "$PR" ] && files=$(gh api --paginate "repos/$GITHUB_REPOSITORY/pulls/$PR/files?per_page=100" -q '.[] | .filename, (.previous_filename // empty)') && [ -n "$files" ]; then
+            if left=$(printf '%s\n' "$files" | grep -vE "$WEB"); then echo "$left"; elif [ $? = 1 ]; then app=false; fi
+          fi
+          echo "app=$app" | tee -a "$GITHUB_OUTPUT"
+
   # Buys from Apple's local test store, nothing charged. iOS 26.2: from 26.3 to 26.5 the simulator ignores test stores
   # outside Xcode (developer.apple.com/forums/thread/826971). Signed, or the store refuses.
   pro:
-    if: github.event_name == 'pull_request'
+    needs: changes
+    if: github.event_name == 'pull_request' && needs.changes.outputs.app == 'true'
     runs-on: macos-26
     timeout-minutes: 45
     steps:
@@ -50,6 +72,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4 # keeps the downloads between runs: Maven answered 429, too many requests
       # No JDK on the Mac, so this is the only place the Kotlin client and Compose screens compile.
       - run: ./gradlew --no-daemon :composeApp:compileKotlinDesktop
         working-directory: kmp
