@@ -27,7 +27,8 @@ Compared against Poetry Foundation, Poetizer, Medium, Glass, Quill and Day One. 
 - [ ] (Note "Harp icon") Co-Stanza and Epiphany both have duplicate harp icons. Make them more unique (`/icon`).
 
 ## Ingested 2026-11-16
-- [ ] (Note "Costanza") Needs a better name, without the dash. Remove the pink; make it blue or something.
+- [ ] (Note "Costanza") Needs a better name, without the dash.
+  - [x] Remove the pink; make it blue or something. (Android, Windows and Linux were the last)
 
 ## Ingested 2026-11-23
 

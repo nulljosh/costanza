@@ -10,12 +10,26 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
 
+// Brand blue #2a70d1 on white with cool greys. Material's own defaults are purple and pink.
+private val StanzaColors = lightColorScheme(
+    primary = Color(0xFF2A70D1),
+    onPrimary = Color.White,
+    background = Color.White,
+    onBackground = Color(0xFF1D1D1F),
+    surface = Color.White,
+    onSurface = Color(0xFF1D1D1F),
+    onSurfaceVariant = Color(0xFF6E6E73),
+    outline = Color(0xFF6E6E73),
+    outlineVariant = Color(0xFFE5E5EA),
+)
+
 @Composable
-fun StanzaTheme(content: @Composable () -> Unit) = MaterialTheme(colorScheme = lightColorScheme(), content = content)
+fun StanzaTheme(content: @Composable () -> Unit) = MaterialTheme(colorScheme = StanzaColors, content = content)
 
 private enum class Screen { Feed, Poem, Write, Account }
 
