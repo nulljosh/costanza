@@ -1,1 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 1024 1024"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fabff"/><stop offset="1" stop-color="#2a70d1"/></linearGradient></defs><rect width="1024" height="1024" rx="224" fill="url(#g)"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="60" d="M420 792C312 720 286 560 340 440C372 368 342 300 282 262M604 792C712 720 738 560 684 440C652 368 682 300 742 262"/><path stroke-width="60" d="M378 792H646M330 372H694"/><path stroke-width="36" d="M452 372V792M512 372V792M572 372V792"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024"><clipPath id="round"><rect width="1024" height="1024" rx="229"/></clipPath><g clip-path="url(#round)">
+<defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#001f3f"/><stop offset=".35" stop-color="#0074d9"/><stop offset=".74" stop-color="#ff851b"/><stop offset="1" stop-color="#ff851b"/></linearGradient></defs>
+<rect width="1024" height="1024" fill="url(#b)"/>
+<circle cx="512" cy="860" r="190" fill="#ffdc00"/>
+<path fill="#0a2d52" d="M0 868 C190 790 330 890 512 872 C720 850 850 790 1024 852 V1024 H0Z"/>
+<g transform="rotate(38 512 440)">
+ <path fill="#fff" d="M512 96 C668 186 696 420 588 650 L512 702 L436 650 C328 420 356 186 512 96Z"/>
+ <path fill="#ff4136" d="M512 96 C668 186 696 420 588 650 L512 702Z" opacity=".9"/>
+ <path fill="none" stroke="#001f3f" stroke-width="18" stroke-linecap="round" d="M512 190 V800"/>
+</g>
+</g></svg>
