@@ -7,10 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		02730C3E67B3C2B330A0636E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6C429A76881DED069D35D9C8 /* Assets.xcassets */; };
 		04596AEB5C1350FE7275CF09 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47C2D2CD5E92C71BD5FE5152 /* ContentView.swift */; };
 		1D817D11DB39A11DD84B6F08 /* StanzaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C93861DFFB86ABEE7ECEAB87 /* StanzaApp.swift */; };
 		21FEB8AECF23B176C917ED3E /* AppPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB55B168047D1F090F3AB01F /* AppPro.swift */; };
 		2821240CF03EDE70DB6C8D6A /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20471AD136F7225D6B357E8 /* Store.swift */; };
+		28C7A7A4237EA55BD7A0504C /* StanzaWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93992391D8743B5990E27073 /* StanzaWatchApp.swift */; };
+		29D33E46B31BFF6CAD0C39BB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F933952EADB050ECE8B4D542 /* ContentView.swift */; };
+		532AE9E5D0A39E3CECAADC7F /* StanzaWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = DA07120F693E48484F021259 /* StanzaWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		7D4F957F753E06C17C8FE41F /* PaywallTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A9C1A3EB1DCADB49525D39 /* PaywallTests.swift */; };
 		8F36289E8B647ED9916624E6 /* CostanzaPro.swift in Sources */ = {isa = PBXBuildFile; fileRef = C739BF7656851A48765991D7 /* CostanzaPro.swift */; };
 		B4B3C7B9932AA98185A407D2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = ED541501F8D494E902204A8A /* Assets.xcassets */; };
@@ -20,6 +24,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		0365791220AE21B59D3C8584 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C7727E852674A0F9D8C08FC4 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1CA220FDA644EC2AFD6A0657;
+			remoteInfo = StanzaWatch;
+		};
 		824F88FAF1E38C53E67B7B39 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = C7727E852674A0F9D8C08FC4 /* Project object */;
@@ -29,19 +40,37 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		3BAE542EDA0375D1C0E769EF /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				532AE9E5D0A39E3CECAADC7F /* StanzaWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		045CBD4E0A1E7549DCD6527B /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
 		430F859EE775DE4D009C953E /* StanzaUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = StanzaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		47C2D2CD5E92C71BD5FE5152 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6C429A76881DED069D35D9C8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		93992391D8743B5990E27073 /* StanzaWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StanzaWatchApp.swift; sourceTree = "<group>"; };
 		979B1C415E874C221D74C6A2 /* Costanza.storekit */ = {isa = PBXFileReference; path = Costanza.storekit; sourceTree = "<group>"; };
 		A3AD1C2A62DC3CEEE926944A /* People.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = People.swift; sourceTree = "<group>"; };
 		C3A9C1A3EB1DCADB49525D39 /* PaywallTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallTests.swift; sourceTree = "<group>"; };
 		C739BF7656851A48765991D7 /* CostanzaPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CostanzaPro.swift; sourceTree = "<group>"; };
 		C93861DFFB86ABEE7ECEAB87 /* StanzaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StanzaApp.swift; sourceTree = "<group>"; };
 		CAAD8852AE4BB829AFBFCC60 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		DA07120F693E48484F021259 /* StanzaWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StanzaWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E5093E19193FDCFF298E1B58 /* Stanza.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Stanza.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		ED541501F8D494E902204A8A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F20471AD136F7225D6B357E8 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		F933952EADB050ECE8B4D542 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		FB55B168047D1F090F3AB01F /* AppPro.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppPro.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -51,8 +80,20 @@
 			children = (
 				E5093E19193FDCFF298E1B58 /* Stanza.app */,
 				430F859EE775DE4D009C953E /* StanzaUITests.xctest */,
+				DA07120F693E48484F021259 /* StanzaWatch.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		7CD05C3A9D502401CEAA9035 /* watchos */ = {
+			isa = PBXGroup;
+			children = (
+				6C429A76881DED069D35D9C8 /* Assets.xcassets */,
+				F933952EADB050ECE8B4D542 /* ContentView.swift */,
+				93992391D8743B5990E27073 /* StanzaWatchApp.swift */,
+			);
+			name = watchos;
+			path = ../watchos;
 			sourceTree = "<group>";
 		};
 		8A62BBDE323A149B5DC4752D = {
@@ -61,6 +102,7 @@
 				ED541501F8D494E902204A8A /* Assets.xcassets */,
 				E6A4CDC8EDD6202ACC059E38 /* Stanza */,
 				E2443B2656ABAB1461AC5D17 /* UITests */,
+				7CD05C3A9D502401CEAA9035 /* watchos */,
 				0BDF4263D25E1EC5FC633B16 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -92,6 +134,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		1CA220FDA644EC2AFD6A0657 /* StanzaWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BDC23AD9E8AC7906C64C98B5 /* Build configuration list for PBXNativeTarget "StanzaWatch" */;
+			buildPhases = (
+				A5485EF104758D733204CAD0 /* Sources */,
+				B32F686535505ECC7DA56F72 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StanzaWatch;
+			packageProductDependencies = (
+			);
+			productName = StanzaWatch;
+			productReference = DA07120F693E48484F021259 /* StanzaWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
 		B9A87B5FC9AFB2A606D07D50 /* StanzaUITests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 5BCDCF3419B105FAD5F184D7 /* Build configuration list for PBXNativeTarget "StanzaUITests" */;
@@ -117,10 +177,12 @@
 			buildPhases = (
 				88F3E474FFE531EA4D164C92 /* Sources */,
 				601A9FB6D541892EFBDB9D40 /* Resources */,
+				3BAE542EDA0375D1C0E769EF /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				1BA9766011D9CF0EAD69339C /* PBXTargetDependency */,
 			);
 			name = Stanza;
 			packageProductDependencies = (
@@ -138,6 +200,10 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
+					1CA220FDA644EC2AFD6A0657 = {
+						DevelopmentTeam = QMM486NPYC;
+						ProvisioningStyle = Automatic;
+					};
 					B9A87B5FC9AFB2A606D07D50 = {
 						TestTargetID = FE86791321F3C1825CCBAA57;
 					};
@@ -161,6 +227,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				1CA220FDA644EC2AFD6A0657 /* StanzaWatch */,
 				FE86791321F3C1825CCBAA57 /* Stanza */,
 				B9A87B5FC9AFB2A606D07D50 /* StanzaUITests */,
 			);
@@ -173,6 +240,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				B4B3C7B9932AA98185A407D2 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B32F686535505ECC7DA56F72 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02730C3E67B3C2B330A0636E /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -209,9 +284,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A5485EF104758D733204CAD0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29D33E46B31BFF6CAD0C39BB /* ContentView.swift in Sources */,
+				28C7A7A4237EA55BD7A0504C /* StanzaWatchApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		1BA9766011D9CF0EAD69339C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1CA220FDA644EC2AFD6A0657 /* StanzaWatch */;
+			targetProxy = 0365791220AE21B59D3C8584 /* PBXContainerItemProxy */;
+		};
 		DBBC6132E0B2B652F9377057 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = FE86791321F3C1825CCBAA57 /* Stanza */;
@@ -291,7 +380,6 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.9;
@@ -356,7 +444,6 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.9;
@@ -377,6 +464,44 @@
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Stanza;
+			};
+			name = Debug;
+		};
+		D3D2DF890C9A09A22A66B35F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QMM486NPYC;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Co-Stanza";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.heyitsmejosh.stanza;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.heyitsmejosh.stanza.watchos;
+				PRODUCT_NAME = Stanza;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		EFFD07AE79E0E83E308938CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QMM486NPYC;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Co-Stanza";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.heyitsmejosh.stanza;
+				INFOPLIST_KEY_WKRunsIndependentlyOfCompanionApp = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.heyitsmejosh.stanza.watchos;
+				PRODUCT_NAME = Stanza;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
 			};
 			name = Debug;
 		};
@@ -443,6 +568,15 @@
 			buildConfigurations = (
 				3538DF41F4F3D14075F101DF /* Debug */,
 				F4418A1E40CFC613F2E8A93E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BDC23AD9E8AC7906C64C98B5 /* Build configuration list for PBXNativeTarget "StanzaWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EFFD07AE79E0E83E308938CD /* Debug */,
+				D3D2DF890C9A09A22A66B35F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
