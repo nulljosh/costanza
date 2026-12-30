@@ -11,6 +11,21 @@ settings:
     MARKETING_VERSION: "1.1.0"
     CURRENT_PROJECT_VERSION: "202612182000"
 targets:
+  WatchTour:
+    type: bundle.ui-testing
+    platform: watchOS
+    deploymentTarget: "10.0"
+    sources: [../watch-tour]
+    dependencies:
+      - target: StanzaWatch
+    settings:
+      base:
+        SWIFT_VERSION: "5.9"
+        PRODUCT_BUNDLE_IDENTIFIER: com.jaybulb.watchtour.costanza
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: StanzaWatch
+    scheme:
+      testTargets: [WatchTour]
   # The watch app, inside the iPhone app.
   StanzaWatch:
     type: application
